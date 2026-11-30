@@ -10,7 +10,7 @@ export default function ThemeToggle({ theme, onToggle }) {
       title={theme === 'light' ? 'Switch to night sketchbook' : 'Switch to day sketchbook'}
     >
       <img
-        src={theme === 'light' ? '/img/ui/moon.svg' : '/img/ui/sun.svg'}
+        src={`${import.meta.env.BASE_URL}img/ui/${theme === 'light' ? 'moon' : 'sun'}.svg`}
         alt=""
         width="28"
         height="28"
