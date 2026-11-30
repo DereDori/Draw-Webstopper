@@ -1,0 +1,98 @@
+@import './variables.css';
+@import './fonts.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+button {
+  font-family: var(--font-mono);
+  cursor: pointer;
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: start;
+  gap: var(--gap);
+  padding: var(--gap);
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .layout > * {
+    grid-row: auto;
+  }
+}
+
+.panel {
+  background: var(--panel);
+  border: 2px solid var(--ink);
+  border-radius: var(--panel-radius);
+  padding: calc(var(--gap) * 0.8);
+}
+
+.rule {
+  border: none;
+  border-top: 1px dashed var(--rule);
+  margin: 12px 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+  font-style: italic;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.placeholder-tone {
+  background-image: radial-gradient(var(--rule) 1px, transparent 1px);
+  background-size: 8px 8px;
+  border: 2px dashed var(--rule);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "pose-tool-posemaniacs",
+    "title": "PoseManiacs",
+    "kind": "tool",
+    "category": "anatomy",
+    "url": "https://www.posemaniacs.com/"
+  },
+  {
+    "id": "pose-tool-line-of-action",
+    "title": "Line of Action",
+    "kind": "challenge",
+    "category": "perspective",
+    "url": "https://line-of-action.com/"
+  },
+  {
+    "id": "hands-reference-tool",
+    "title": "Hand-o-matic",
+    "kind": "tool",
+    "category": "hands",
+    "url": "https://www.hand-o-matic.com/"
+  },
+  {
+    "id": "faces-planes-pdf",
+    "title": "Planes of the Head",
+    "kind": "pdf",
+    "category": "faces",
+    "url": "https://github.com/REPLACE_OWNER/REPLACE_REPO/releases/download/assets/planes-of-the-head.pdf"
+  },
+  {
+    "id": "color-theory-itten",
+    "title": "Itten's Color Wheel",
+    "kind": "to-copy",
+    "category": "color theory",
+    "url": "https://en.wikipedia.org/wiki/Johannes_Itten"
+  }
+]

@@ -1,0 +1,28 @@
+.studies-list__title {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+  font-style: italic;
+}
+
+.studies-list__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.studies-list__item {
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 1px dashed var(--rule);
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  text-transform: lowercase;
+}
+
+.studies-list__item.is-active span:first-child {
+  color: var(--accent);
+}
