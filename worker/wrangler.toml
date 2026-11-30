@@ -8,7 +8,7 @@ bucket_name = "draw-webstopper"
 
 [vars]
 # The GitHub Pages origin allowed to call this Worker from the browser.
-ALLOWED_ORIGIN = "https://REPLACE_USERNAME.github.io"
+ALLOWED_ORIGIN = "https://deredori.workers.dev"
 
 # Real secret, never committed — set with:
 #   wrangler secret put UPLOAD_PASSPHRASE
